@@ -1,0 +1,44 @@
+{
+  "C0AB111": {
+    "ok": true,
+    "messages": [
+      {
+        "type": "message",
+        "user": "U0123ANA",
+        "text": "Pessoal, alguém já falou com o Carlos Menezes da Metalúrgica AB? Tenho call técnica com o TI deles e queria contexto. Sei que o <@U0456BETO> já atendeu essa conta antes.",
+        "ts": "1783947600.000100",
+        "thread_ts": "1783947600.000100",
+        "reply_count": 2
+      }
+    ],
+    "has_more": false
+  },
+  "C0CD222": {
+    "ok": true,
+    "messages": [
+      {
+        "type": "message",
+        "user": "U0123ANA",
+        "text": "Update Compressores CD: piloto validado! O alerta preditivo evitou a quebra do compressor 3. Fernanda pediu proposta formal de expansão até sexta. Detalhes no deal: <https://app.hubspot.com/contacts/101/deal/hs_deal_5002|deal no HubSpot>",
+        "ts": "1784210400.000200",
+        "thread_ts": "1784210400.000200",
+        "reply_count": 1
+      }
+    ],
+    "has_more": false
+  },
+  "C0XX999": {
+    "ok": true,
+    "messages": [
+      {
+        "type": "message",
+        "user": "U0789CARLA",
+        "text": "Alguém sabe onde fica o formulário de reembolso de viagem? Procurei no drive e não achei &gt;.&lt;",
+        "ts": "1784484000.000300",
+        "thread_ts": "1784484000.000300",
+        "reply_count": 1
+      }
+    ],
+    "has_more": false
+  }
+}

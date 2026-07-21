@@ -1,0 +1,16 @@
+{
+  "C0AB111": {
+    "channel_name": "deal-metalurgica-ab",
+    "company_id": "hs_company_101",
+    "company_name": "Metalúrgica AB",
+    "deal_id": "hs_deal_5001",
+    "deal_name": "Metalúrgica AB - Sensores TRACTIAN"
+  },
+  "C0CD222": {
+    "channel_name": "deal-compressores-cd",
+    "company_id": "hs_company_102",
+    "company_name": "Compressores CD",
+    "deal_id": "hs_deal_5002",
+    "deal_name": "Compressores CD - Expansão"
+  }
+}

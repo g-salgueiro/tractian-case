@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hs_note_301",
+    "deal_id": "hs_deal_5001",
+    "properties": {
+      "hs_note_body": "<p><b>Resumo da discovery call (12/07):</b></p><p>Carlos Menezes (Dir. de Operações) demonstrou interesse real. A dor dele é <b>manutenção reativa</b> &mdash; 3 plantas rodando em planilha.</p><p><b>Objeção principal:</b> integração com SAP é requisito bloqueante. Sem isso, não fecha.</p><p>Próximo passo: enviar doc de integração e agendar call técnica com TI.&nbsp;</p>",
+      "hs_timestamp": "2026-07-12T15:30:00Z",
+      "hubspot_owner_id": "owner_ana_souza"
+    },
+    "createdAt": "2026-07-12T15:30:00.123Z",
+    "updatedAt": "2026-07-12T15:30:00.123Z",
+    "archived": false
+  },
+  {
+    "id": "hs_note_302",
+    "deal_id": "hs_deal_5002",
+    "properties": {
+      "hs_note_body": "Piloto da Compressores CD caminhando bem. 10 sensores instalados, primeiro alerta preditivo já evitou uma quebra no compressor 3. Fernanda pediu proposta formal de expansão até sexta. Ela leva ao diretor na semana seguinte.",
+      "hs_timestamp": "2026-07-15T11:15:00Z",
+      "hubspot_owner_id": "owner_ana_souza"
+    },
+    "createdAt": "2026-07-15T11:15:00.456Z",
+    "updatedAt": "2026-07-15T11:15:00.456Z",
+    "archived": false
+  },
+  {
+    "id": "hs_note_303",
+    "deal_id": "hs_deal_5001",
+    "properties": {
+      "hs_note_body": "<p>Ligação rápida com o Carlos. Ele perguntou sobre <i>certificações de segurança</i> da plataforma (ISO 27001) porque o time de TI dele vai perguntar. Respondi que envio o pacote de compliance por e-mail.</p><ul><li>Enviar certificados ISO</li><li>Confirmar data da call técnica</li></ul>",
+      "hs_timestamp": "2026-07-17T10:00:00Z",
+      "hubspot_owner_id": "owner_ana_souza"
+    },
+    "createdAt": "2026-07-17T10:00:00.789Z",
+    "updatedAt": "2026-07-17T10:05:00.789Z",
+    "archived": false
+  }
+]

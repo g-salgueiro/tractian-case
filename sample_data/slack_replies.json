@@ -1,0 +1,67 @@
+{
+  "C0AB111": {
+    "1783947600.000100": [
+      {
+        "type": "message",
+        "user": "U0123ANA",
+        "text": "Pessoal, alguém já falou com o Carlos Menezes da Metalúrgica AB? Tenho call técnica com o TI deles e queria contexto. Sei que o <@U0456BETO> já atendeu essa conta antes.",
+        "ts": "1783947600.000100",
+        "thread_ts": "1783947600.000100"
+      },
+      {
+        "type": "message",
+        "user": "U0456BETO",
+        "text": "Fala <@U0123ANA>! Sim, atendi eles no ano passado. O Carlos é muito técnico, gosta de ir direto ao ponto. Cuidado que o TI dele é bem rigoroso com segurança. Tem material bom aqui: <https://tractian.com/security|pacote de compliance>",
+        "ts": "1783947900.000101",
+        "thread_ts": "1783947600.000100",
+        "parent_user_id": "U0123ANA"
+      },
+      {
+        "type": "message",
+        "user": "U0123ANA",
+        "text": "Perfeito, valeu Beto! Vou levar o pacote de compliance na call.",
+        "ts": "1783948800.000102",
+        "thread_ts": "1783947600.000100",
+        "parent_user_id": "U0123ANA"
+      }
+    ]
+  },
+  "C0CD222": {
+    "1784210400.000200": [
+      {
+        "type": "message",
+        "user": "U0123ANA",
+        "text": "Update Compressores CD: piloto validado! O alerta preditivo evitou a quebra do compressor 3. Fernanda pediu proposta formal de expansão até sexta. Detalhes no deal: <https://app.hubspot.com/contacts/101/deal/hs_deal_5002|deal no HubSpot>",
+        "ts": "1784210400.000200",
+        "thread_ts": "1784210400.000200"
+      },
+      {
+        "type": "message",
+        "user": "U0789CARLA",
+        "text": "Que ótimo! Esse caso do compressor 3 vai virar case de sucesso com certeza. Posso usar no QBR?",
+        "ts": "1784211000.000201",
+        "thread_ts": "1784210400.000200",
+        "parent_user_id": "U0123ANA"
+      }
+    ]
+  },
+  "C0XX999": {
+    "1784484000.000300": [
+      {
+        "type": "message",
+        "user": "U0789CARLA",
+        "text": "Alguém sabe onde fica o formulário de reembolso de viagem? Procurei no drive e não achei &gt;.&lt;",
+        "ts": "1784484000.000300",
+        "thread_ts": "1784484000.000300"
+      },
+      {
+        "type": "message",
+        "user": "U0456BETO",
+        "text": "Tá na pasta Financeiro &gt; Reembolsos. Te mando o link no privado.",
+        "ts": "1784484600.000301",
+        "thread_ts": "1784484000.000300",
+        "parent_user_id": "U0789CARLA"
+      }
+    ]
+  }
+}
